@@ -13,7 +13,7 @@ Append-only record of every signal Live Over Bot posted. Paper signals: no bets 
 | Net units | +0.00u |
 | Max drawdown | 0.00u |
 
-Updated 2026-12-31 22:28 UTC · 0 events · last hash `-`
+Updated 2027-01-01 06:52 UTC · 0 events · last hash `-`
 
 ## Files
 - `ledger.csv`: one row per signal
