@@ -5,15 +5,15 @@ Append-only record of every signal Live Over Bot posted. Paper signals: no bets 
 | Metric | Value |
 |---|---|
 | Signals | 2 |
-| Settled | 1 |
-| Pending | 1 |
-| Wins / Losses / Void | 1 / 0 / 0 |
+| Settled | 2 |
+| Pending | 0 |
+| Wins / Losses / Void | 2 / 0 / 0 |
 | Win rate | 100.0% |
-| ROI (flat 1u) | +110.0% |
-| Net units | +1.10u |
+| ROI (flat 1u) | +98.8% |
+| Net units | +1.98u |
 | Max drawdown | 0.00u |
 
-Updated 2027-01-01 10:32 UTC · 3 events · last hash `25088e3b0c85247228bbb7996b30839e246359405b5471fef3707a2098e81986`
+Updated 2027-01-01 10:53 UTC · 4 events · last hash `b27c7767e7adc5b2670a6ea8891f9ce97b0670167f0c2bb32ebbefee46f27a34`
 
 ## Files
 - `ledger.csv`: one row per signal

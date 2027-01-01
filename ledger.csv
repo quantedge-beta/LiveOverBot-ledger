@@ -1,3 +1,3 @@
 signal_id,signal_utc,league,home,away,minute,score,rule,market,line,odds,stake_units,status,pnl_units,settled_at_utc,published_hash,settled_hash
 LO00001,2027-01-01T09:22:28Z,Bangladesh. Premier League,Mohammedan Dhaka,Brothers Union,47,1-1,drop,OVER,4.5,2.1,1.0,WIN,1.1,2027-01-01T10:32:06Z,60613227178598bc38c6f780fab8a1093a3f4f40d50279f04ba0c51286ff215e,25088e3b0c85247228bbb7996b30839e246359405b5471fef3707a2098e81986
-LO00002,2027-01-01T10:04:40Z,Myanmar. National League,Sagaing United,Yangon United,46,0-3,steam,OVER,5.5,1.875,1.0,PENDING,0.0,,778bedc249c640a5a8c6bd37413563200490e6959bb8eaf4f54fcfd0cd05cfd1,
+LO00002,2027-01-01T10:04:40Z,Myanmar. National League,Sagaing United,Yangon United,46,0-3,steam,OVER,5.5,1.875,1.0,WIN,0.875,2027-01-01T10:53:52Z,778bedc249c640a5a8c6bd37413563200490e6959bb8eaf4f54fcfd0cd05cfd1,b27c7767e7adc5b2670a6ea8891f9ce97b0670167f0c2bb32ebbefee46f27a34
