@@ -1,6 +1,6 @@
-# Live Over Bot · Signal Ledger
+# The Scouter · Signal Ledger
 
-Append-only record of every signal Live Over Bot posted. Paper signals: no bets are placed.
+Append-only record of every signal The Scouter posted. Paper signals: no bets are placed.
 
 | Metric | Value |
 |---|---|
@@ -13,7 +13,7 @@ Append-only record of every signal Live Over Bot posted. Paper signals: no bets 
 | Net units | +1.98u |
 | Max drawdown | 0.00u |
 
-Updated 2027-01-01 11:05 UTC · 4 events · last hash `b27c7767e7adc5b2670a6ea8891f9ce97b0670167f0c2bb32ebbefee46f27a34`
+Updated 2027-01-01 11:11 UTC · 4 events · last hash `b27c7767e7adc5b2670a6ea8891f9ce97b0670167f0c2bb32ebbefee46f27a34`
 
 ## Files
 - `ledger.csv`: one row per signal
