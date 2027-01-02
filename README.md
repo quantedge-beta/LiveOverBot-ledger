@@ -13,7 +13,7 @@ Append-only record of every signal The Scouter posted. Paper signals: no bets ar
 | Net units | −0.42u |
 | Max drawdown | 3.50u |
 
-Updated 2027-01-02 12:56 UTC · 16 events · last hash `a89f6b4c36998ec27e489f67d9ddcadaf14f6002d7bf5c9ca3d833ff7e246d29`
+Updated 2027-01-02 13:06 UTC · 16 events · last hash `a89f6b4c36998ec27e489f67d9ddcadaf14f6002d7bf5c9ca3d833ff7e246d29`
 
 ## Files
 - `ledger.csv`: one row per signal
