@@ -4,16 +4,16 @@ Append-only record of every signal The Scouter posted. Paper signals: no bets ar
 
 | Metric | Value |
 |---|---|
-| Signals | 7 |
+| Signals | 8 |
 | Settled | 7 |
-| Pending | 0 |
+| Pending | 1 |
 | Wins / Losses / Void | 3 / 4 / 0 |
 | Win rate | 42.9% |
 | ROI (flat 1u) | -21.8% |
 | Net units | −1.52u |
 | Max drawdown | 3.50u |
 
-Updated 2027-01-02 11:58 UTC · 14 events · last hash `ea7ad49985fb1a34a4ce9b5b1c4519a36de43c011592b2583dccd0b4bbced408`
+Updated 2027-01-02 12:10 UTC · 15 events · last hash `e104b0b0c984bd179981c8a320b83291947b3edbf1145797b943961057462016`
 
 ## Files
 - `ledger.csv`: one row per signal
